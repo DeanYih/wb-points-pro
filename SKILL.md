@@ -3,7 +3,7 @@ name: wb-points-pro
 slug: wb-points-pro
 displayName: WorkBuddy积分加油站
 description: 自动领取 WorkBuddy「Buddy 加油站」每日签到积分 + 派猫猫旅行奖励。三通道自动降级（官方 WBIPC 宿主通道 → 按官方 wbipc 协议握手 → 长效令牌自续期），领取后二次复核、请求级重试、接口主备降级、并发守卫，支持开机补签与多渠道推送；兼容 5.6.2+ 加密登录态，登录态只读、绝不改写。当用户说"签到 / 领积分 / 领今日积分 / 今天签到了吗 / 查积分 / 连签多少天 / 派猫猫旅行 / 派 Buddy 出门 / 猫猫回来了吗 / 每天自动签到 / 检查签到环境 / 签到失败了 / 长效令牌 / 免客户端签到"时使用。跨平台 Windows / macOS / Linux，纯 Python 标准库零依赖。
-version: 1.6.10
+version: 1.6.12
 author: agent
 category: 效率工具
 agent_created: true
