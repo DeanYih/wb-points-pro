@@ -2,7 +2,7 @@
 
 自动领取 WorkBuddy「Buddy 加油站」每日签到积分 + 派猫猫旅行奖励。纯 Python 标准库零依赖，跨平台 Windows / macOS / Linux。
 
-当前版本：v1.6.11
+当前版本：v1.6.12
 
 ## 特性
 
@@ -51,7 +51,8 @@ python scripts/wb_points.py --setup             # 注册开机补签
 
 ## 版本
 
-- v1.6.11：SkillHub 当前版
+- v1.6.12：客户端二进制识别扩展 `workbuddy-app.exe`（配合 `--sync-token` 取密钥）；版本号与文档对齐
+- v1.6.11：版本号与发布标签对齐（内容等同 1.6.10）
 - v1.6.10：冷启动加固（`open_channel` 异常捕获、通知子进程 `CREATE_NO_WINDOW`）
 - v1.6.9：开机补签强制 `--channel longtoken`，消除 PowerShell 闪窗
 - v1.6.8：自启脚本 ASCII 注释 + 非 ASCII 路径 UTF-16LE(BOM)，修复 VBScript 报错
