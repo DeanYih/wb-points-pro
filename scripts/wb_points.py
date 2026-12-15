@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-WorkBuddy积分加油站 · 多通道容错版（wb-points-pro v1.6.10）
+WorkBuddy积分加油站 · 多通道容错版（wb-points-pro v1.6.12）
 
 自动领取「Buddy 加油站」每日签到积分 + 派猫猫旅行奖励。
 
@@ -56,7 +56,7 @@ import time
 import urllib.error
 import urllib.request
 
-VERSION = "1.6.10"
+VERSION = "1.6.12"
 
 DEFAULT_DOMAIN = "www.workbuddy.cn"
 PATH_STATUS = "/v2/billing/meter/checkin-activity-status"
